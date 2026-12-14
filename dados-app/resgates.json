@@ -1,0 +1,64 @@
+[
+ {
+  "id": "bon-ex1",
+  "data_hora": "2026-12-04T15:00",
+  "coletor_id": "COL-1044",
+  "bonus_id": "folga",
+  "bonus": "Um dia de folga extra",
+  "custo": 800,
+  "status": "aprovado",
+  "exemplo": true
+ },
+ {
+  "id": "bon-ex2",
+  "data_hora": "2026-12-07T11:00",
+  "coletor_id": "COL-1043",
+  "bonus_id": "destaque",
+  "bonus": "Destaque do mês no mural",
+  "custo": 100,
+  "status": "aprovado",
+  "exemplo": true
+ },
+ {
+  "id": "bon-ex3",
+  "data_hora": "2026-12-09T16:00",
+  "coletor_id": "COL-1045",
+  "bonus_id": "saida",
+  "bonus": "Saída antecipada (2 horas)",
+  "custo": 400,
+  "status": "recusado",
+  "exemplo": true
+ },
+ {
+  "id": "bon-ex4",
+  "data_hora": "2026-12-11T10:00",
+  "coletor_id": "COL-1046",
+  "bonus_id": "destaque",
+  "bonus": "Destaque do mês no mural",
+  "custo": 100,
+  "status": "recusado",
+  "exemplo": true,
+  "decidido_em": "2026-12-13T19:59"
+ },
+ {
+  "id": "bon-ex5",
+  "data_hora": "2026-12-12T14:00",
+  "coletor_id": "COL-1043",
+  "bonus_id": "escala",
+  "bonus": "Prioridade na escolha da escala",
+  "custo": 250,
+  "status": "pendente",
+  "exemplo": true
+ },
+ {
+  "id": "bon-ex6",
+  "data_hora": "2026-12-13T09:00",
+  "coletor_id": "COL-1044",
+  "bonus_id": "saida",
+  "bonus": "Saída antecipada (2 horas)",
+  "custo": 400,
+  "status": "aprovado",
+  "exemplo": true,
+  "decidido_em": "2026-12-13T19:58"
+ }
+]
