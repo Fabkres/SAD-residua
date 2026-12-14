@@ -1,0 +1,2366 @@
+{
+ "ultima_data": "2026-12-12",
+ "linhas_treino": 4344,
+ "premissas": {
+  "capacidade": 12.0,
+  "viagens": 3
+ },
+ "populacao": {
+  "Santa Maria": 60000,
+  "Jabotiana": 45000,
+  "Santos Dumont": 42000,
+  "Farolândia": 40000,
+  "Luzia": 32000,
+  "Inácio Barbosa": 30000,
+  "Siqueira Campos": 26000,
+  "Grageru": 24000,
+  "Centro": 18000,
+  "Jardins": 20000,
+  "Coroa do Meio": 18000,
+  "Atalaia": 15000
+ },
+ "dias": [
+  {
+   "data": "2026-12-13",
+   "dia_semana": "domingo",
+   "feriado": null,
+   "bairros": [
+    {
+     "bairro": "Santa Maria",
+     "previsto": 55.45,
+     "inferior": 50.45,
+     "superior": 60.94,
+     "media_7d": 68.23,
+     "variacao_pct": -18.7,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 68.23,
+      "nivel_recente": 68.4,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "alta",
+     "motivos": [
+      "10 de 11 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 10,
+      "vazias": 1
+     }
+    },
+    {
+     "bairro": "Jabotiana",
+     "previsto": 39.97,
+     "inferior": 36.36,
+     "superior": 43.93,
+     "media_7d": 49.46,
+     "variacao_pct": -19.2,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 49.46,
+      "nivel_recente": 49.31,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "alta",
+     "motivos": [
+      "7 de 9 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 7,
+      "vazias": 2
+     }
+    },
+    {
+     "bairro": "Inácio Barbosa",
+     "previsto": 26.29,
+     "inferior": 23.92,
+     "superior": 28.9,
+     "media_7d": 32.61,
+     "variacao_pct": -19.4,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 32.61,
+      "nivel_recente": 32.44,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "alta",
+     "motivos": [
+      "2 de 3 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 2,
+      "vazias": 1
+     }
+    },
+    {
+     "bairro": "Jardins",
+     "previsto": 20.59,
+     "inferior": 18.74,
+     "superior": 22.63,
+     "media_7d": 25.47,
+     "variacao_pct": -19.1,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 25.47,
+      "nivel_recente": 25.4,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "alta",
+     "motivos": [
+      "2 de 3 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 2,
+      "vazias": 1
+     }
+    },
+    {
+     "bairro": "Centro",
+     "previsto": 15.72,
+     "inferior": 14.3,
+     "superior": 17.27,
+     "media_7d": 19.57,
+     "variacao_pct": -19.7,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 19.57,
+      "nivel_recente": 19.39,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "alta",
+     "motivos": [
+      "3 de 5 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 3,
+      "vazias": 2
+     }
+    },
+    {
+     "bairro": "Santos Dumont",
+     "previsto": 36.76,
+     "inferior": 33.45,
+     "superior": 40.41,
+     "media_7d": 45.37,
+     "variacao_pct": -19.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 45.37,
+      "nivel_recente": 45.36,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "3 de 10 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 3,
+      "vazias": 7
+     }
+    },
+    {
+     "bairro": "Farolândia",
+     "previsto": 36.09,
+     "inferior": 32.84,
+     "superior": 39.67,
+     "media_7d": 44.58,
+     "variacao_pct": -19.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 44.58,
+      "nivel_recente": 44.53,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "1 de 8 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 1,
+      "vazias": 7
+     }
+    },
+    {
+     "bairro": "Luzia",
+     "previsto": 28.44,
+     "inferior": 25.87,
+     "superior": 31.25,
+     "media_7d": 35.06,
+     "variacao_pct": -18.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 35.06,
+      "nivel_recente": 35.08,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "2 de 6 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 2,
+      "vazias": 4
+     }
+    },
+    {
+     "bairro": "Siqueira Campos",
+     "previsto": 23.54,
+     "inferior": 21.42,
+     "superior": 25.87,
+     "media_7d": 29.13,
+     "variacao_pct": -19.2,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 29.13,
+      "nivel_recente": 29.04,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "1 de 5 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 1,
+      "vazias": 4
+     }
+    },
+    {
+     "bairro": "Grageru",
+     "previsto": 21.81,
+     "inferior": 19.84,
+     "superior": 23.97,
+     "media_7d": 26.94,
+     "variacao_pct": -19.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 26.94,
+      "nivel_recente": 26.9,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "1 de 4 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 1,
+      "vazias": 3
+     }
+    },
+    {
+     "bairro": "Coroa do Meio",
+     "previsto": 18.78,
+     "inferior": 17.08,
+     "superior": 20.64,
+     "media_7d": 23.32,
+     "variacao_pct": -19.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 23.32,
+      "nivel_recente": 23.17,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Atalaia",
+     "previsto": 15.36,
+     "inferior": 13.97,
+     "superior": 16.88,
+     "media_7d": 19.04,
+     "variacao_pct": -19.4,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 19.04,
+      "nivel_recente": 18.95,
+      "fatores": [
+       {
+        "nome": "Dia da semana (domingo)",
+        "pct": -18.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "0 de 2 lixeiras relatadas cheias"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 2
+     }
+    }
+   ],
+   "total": 338.8,
+   "total_superior": 372.4,
+   "caminhoes": 11
+  },
+  {
+   "data": "2026-12-14",
+   "dia_semana": "segunda",
+   "feriado": null,
+   "bairros": [
+    {
+     "bairro": "Santa Maria",
+     "previsto": 82.14,
+     "inferior": 74.73,
+     "superior": 90.27,
+     "media_7d": 68.9,
+     "variacao_pct": 19.2,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 68.9,
+      "nivel_recente": 67.77,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jabotiana",
+     "previsto": 58.67,
+     "inferior": 53.38,
+     "superior": 64.48,
+     "media_7d": 49.29,
+     "variacao_pct": 19.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 49.29,
+      "nivel_recente": 48.41,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Santos Dumont",
+     "previsto": 54.54,
+     "inferior": 49.62,
+     "superior": 59.94,
+     "media_7d": 45.67,
+     "variacao_pct": 19.4,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 45.67,
+      "nivel_recente": 45.0,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Farolândia",
+     "previsto": 53.49,
+     "inferior": 48.67,
+     "superior": 58.79,
+     "media_7d": 44.76,
+     "variacao_pct": 19.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 44.76,
+      "nivel_recente": 44.13,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Luzia",
+     "previsto": 42.25,
+     "inferior": 38.44,
+     "superior": 46.44,
+     "media_7d": 35.52,
+     "variacao_pct": 18.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 35.52,
+      "nivel_recente": 34.86,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Inácio Barbosa",
+     "previsto": 38.63,
+     "inferior": 35.15,
+     "superior": 42.46,
+     "media_7d": 32.46,
+     "variacao_pct": 19.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 32.46,
+      "nivel_recente": 31.87,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Siqueira Campos",
+     "previsto": 34.85,
+     "inferior": 31.7,
+     "superior": 38.3,
+     "media_7d": 29.26,
+     "variacao_pct": 19.1,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 29.26,
+      "nivel_recente": 28.75,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Grageru",
+     "previsto": 32.34,
+     "inferior": 29.42,
+     "superior": 35.54,
+     "media_7d": 27.24,
+     "variacao_pct": 18.7,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 27.24,
+      "nivel_recente": 26.68,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jardins",
+     "previsto": 30.54,
+     "inferior": 27.79,
+     "superior": 33.57,
+     "media_7d": 25.68,
+     "variacao_pct": 18.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 25.68,
+      "nivel_recente": 25.2,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Coroa do Meio",
+     "previsto": 27.56,
+     "inferior": 25.07,
+     "superior": 30.29,
+     "media_7d": 23.22,
+     "variacao_pct": 18.7,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 23.22,
+      "nivel_recente": 22.74,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Centro",
+     "previsto": 23.0,
+     "inferior": 20.93,
+     "superior": 25.28,
+     "media_7d": 19.36,
+     "variacao_pct": 18.8,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 19.36,
+      "nivel_recente": 18.98,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Atalaia",
+     "previsto": 22.66,
+     "inferior": 20.62,
+     "superior": 24.91,
+     "media_7d": 19.12,
+     "variacao_pct": 18.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 19.12,
+      "nivel_recente": 18.7,
+      "fatores": [
+       {
+        "nome": "Dia da semana (segunda)",
+        "pct": 21.2
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    }
+   ],
+   "total": 500.7,
+   "total_superior": 550.3,
+   "caminhoes": 16
+  },
+  {
+   "data": "2026-12-15",
+   "dia_semana": "terça",
+   "feriado": null,
+   "bairros": [
+    {
+     "bairro": "Santa Maria",
+     "previsto": 70.55,
+     "inferior": 64.19,
+     "superior": 77.54,
+     "media_7d": 68.14,
+     "variacao_pct": 3.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 68.14,
+      "nivel_recente": 67.6,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jabotiana",
+     "previsto": 50.34,
+     "inferior": 45.8,
+     "superior": 55.32,
+     "media_7d": 48.77,
+     "variacao_pct": 3.2,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 48.77,
+      "nivel_recente": 48.23,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Santos Dumont",
+     "previsto": 47.62,
+     "inferior": 43.32,
+     "superior": 52.34,
+     "media_7d": 45.98,
+     "variacao_pct": 3.6,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 45.98,
+      "nivel_recente": 45.63,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Farolândia",
+     "previsto": 46.83,
+     "inferior": 42.61,
+     "superior": 51.47,
+     "media_7d": 45.24,
+     "variacao_pct": 3.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 45.24,
+      "nivel_recente": 44.87,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Luzia",
+     "previsto": 36.34,
+     "inferior": 33.06,
+     "superior": 39.94,
+     "media_7d": 35.28,
+     "variacao_pct": 3.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 35.28,
+      "nivel_recente": 34.82,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Inácio Barbosa",
+     "previsto": 33.36,
+     "inferior": 30.35,
+     "superior": 36.66,
+     "media_7d": 32.39,
+     "variacao_pct": 3.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 32.39,
+      "nivel_recente": 31.96,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Siqueira Campos",
+     "previsto": 30.26,
+     "inferior": 27.54,
+     "superior": 33.26,
+     "media_7d": 29.37,
+     "variacao_pct": 3.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 29.37,
+      "nivel_recente": 29.0,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Grageru",
+     "previsto": 27.71,
+     "inferior": 25.21,
+     "superior": 30.45,
+     "media_7d": 26.96,
+     "variacao_pct": 2.8,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 26.96,
+      "nivel_recente": 26.55,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jardins",
+     "previsto": 26.44,
+     "inferior": 24.06,
+     "superior": 29.06,
+     "media_7d": 25.67,
+     "variacao_pct": 3.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 25.67,
+      "nivel_recente": 25.34,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Coroa do Meio",
+     "previsto": 23.67,
+     "inferior": 21.53,
+     "superior": 26.01,
+     "media_7d": 23.01,
+     "variacao_pct": 2.8,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 23.01,
+      "nivel_recente": 22.68,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Centro",
+     "previsto": 19.96,
+     "inferior": 18.16,
+     "superior": 21.94,
+     "media_7d": 19.39,
+     "variacao_pct": 2.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 19.39,
+      "nivel_recente": 19.13,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Atalaia",
+     "previsto": 19.48,
+     "inferior": 17.72,
+     "superior": 21.41,
+     "media_7d": 18.93,
+     "variacao_pct": 2.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 18.93,
+      "nivel_recente": 18.67,
+      "fatores": [
+       {
+        "nome": "Dia da semana (terça)",
+        "pct": 4.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    }
+   ],
+   "total": 432.6,
+   "total_superior": 475.4,
+   "caminhoes": 14
+  },
+  {
+   "data": "2026-12-16",
+   "dia_semana": "quarta",
+   "feriado": null,
+   "bairros": [
+    {
+     "bairro": "Santa Maria",
+     "previsto": 67.59,
+     "inferior": 61.5,
+     "superior": 74.29,
+     "media_7d": 68.51,
+     "variacao_pct": -1.3,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 68.51,
+      "nivel_recente": 67.84,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jabotiana",
+     "previsto": 47.96,
+     "inferior": 43.64,
+     "superior": 52.72,
+     "media_7d": 48.73,
+     "variacao_pct": -1.6,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 48.73,
+      "nivel_recente": 48.14,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Santos Dumont",
+     "previsto": 45.96,
+     "inferior": 41.82,
+     "superior": 50.52,
+     "media_7d": 46.6,
+     "variacao_pct": -1.4,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 46.6,
+      "nivel_recente": 46.13,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Farolândia",
+     "previsto": 45.07,
+     "inferior": 41.0,
+     "superior": 49.53,
+     "media_7d": 45.8,
+     "variacao_pct": -1.6,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 45.8,
+      "nivel_recente": 45.23,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Luzia",
+     "previsto": 34.73,
+     "inferior": 31.6,
+     "superior": 38.17,
+     "media_7d": 35.14,
+     "variacao_pct": -1.2,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 35.14,
+      "nivel_recente": 34.86,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Inácio Barbosa",
+     "previsto": 31.78,
+     "inferior": 28.92,
+     "superior": 34.93,
+     "media_7d": 32.3,
+     "variacao_pct": -1.6,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 32.3,
+      "nivel_recente": 31.9,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Siqueira Campos",
+     "previsto": 28.97,
+     "inferior": 26.36,
+     "superior": 31.85,
+     "media_7d": 29.43,
+     "variacao_pct": -1.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 29.43,
+      "nivel_recente": 29.08,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Grageru",
+     "previsto": 26.38,
+     "inferior": 24.0,
+     "superior": 28.99,
+     "media_7d": 26.75,
+     "variacao_pct": -1.4,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 26.75,
+      "nivel_recente": 26.48,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jardins",
+     "previsto": 25.4,
+     "inferior": 23.11,
+     "superior": 27.92,
+     "media_7d": 25.74,
+     "variacao_pct": -1.3,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 25.74,
+      "nivel_recente": 25.5,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Coroa do Meio",
+     "previsto": 22.56,
+     "inferior": 20.53,
+     "superior": 24.8,
+     "media_7d": 22.97,
+     "variacao_pct": -1.8,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 22.97,
+      "nivel_recente": 22.65,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Centro",
+     "previsto": 19.14,
+     "inferior": 17.41,
+     "superior": 21.03,
+     "media_7d": 19.5,
+     "variacao_pct": -1.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 19.5,
+      "nivel_recente": 19.21,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Atalaia",
+     "previsto": 18.64,
+     "inferior": 16.96,
+     "superior": 20.48,
+     "media_7d": 19.01,
+     "variacao_pct": -2.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 19.01,
+      "nivel_recente": 18.7,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quarta)",
+        "pct": -0.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    }
+   ],
+   "total": 414.2,
+   "total_superior": 455.2,
+   "caminhoes": 13
+  },
+  {
+   "data": "2026-12-17",
+   "dia_semana": "quinta",
+   "feriado": null,
+   "bairros": [
+    {
+     "bairro": "Santa Maria",
+     "previsto": 66.8,
+     "inferior": 60.78,
+     "superior": 73.42,
+     "media_7d": 67.9,
+     "variacao_pct": -1.6,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 67.9,
+      "nivel_recente": 67.41,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jabotiana",
+     "previsto": 47.38,
+     "inferior": 43.11,
+     "superior": 52.08,
+     "media_7d": 48.12,
+     "variacao_pct": -1.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 48.12,
+      "nivel_recente": 47.81,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Santos Dumont",
+     "previsto": 45.71,
+     "inferior": 41.59,
+     "superior": 50.24,
+     "media_7d": 46.46,
+     "variacao_pct": -1.6,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 46.46,
+      "nivel_recente": 46.12,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Farolândia",
+     "previsto": 44.39,
+     "inferior": 40.39,
+     "superior": 48.79,
+     "media_7d": 45.24,
+     "variacao_pct": -1.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 45.24,
+      "nivel_recente": 44.8,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Luzia",
+     "previsto": 34.82,
+     "inferior": 31.68,
+     "superior": 38.27,
+     "media_7d": 35.51,
+     "variacao_pct": -1.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 35.51,
+      "nivel_recente": 35.14,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Inácio Barbosa",
+     "previsto": 31.64,
+     "inferior": 28.78,
+     "superior": 34.77,
+     "media_7d": 32.13,
+     "variacao_pct": -1.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 32.13,
+      "nivel_recente": 31.92,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Siqueira Campos",
+     "previsto": 28.74,
+     "inferior": 26.15,
+     "superior": 31.59,
+     "media_7d": 29.39,
+     "variacao_pct": -2.2,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 29.39,
+      "nivel_recente": 29.0,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Grageru",
+     "previsto": 26.39,
+     "inferior": 24.01,
+     "superior": 29.01,
+     "media_7d": 26.95,
+     "variacao_pct": -2.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 26.95,
+      "nivel_recente": 26.63,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jardins",
+     "previsto": 25.42,
+     "inferior": 23.12,
+     "superior": 27.93,
+     "media_7d": 25.99,
+     "variacao_pct": -2.2,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 25.99,
+      "nivel_recente": 25.65,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Coroa do Meio",
+     "previsto": 22.35,
+     "inferior": 20.33,
+     "superior": 24.56,
+     "media_7d": 22.81,
+     "variacao_pct": -2.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 22.81,
+      "nivel_recente": 22.55,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Centro",
+     "previsto": 18.94,
+     "inferior": 17.23,
+     "superior": 20.81,
+     "media_7d": 19.35,
+     "variacao_pct": -2.2,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 19.35,
+      "nivel_recente": 19.11,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Atalaia",
+     "previsto": 18.38,
+     "inferior": 16.73,
+     "superior": 20.2,
+     "media_7d": 18.79,
+     "variacao_pct": -2.1,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 18.79,
+      "nivel_recente": 18.55,
+      "fatores": [
+       {
+        "nome": "Dia da semana (quinta)",
+        "pct": -0.9
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    }
+   ],
+   "total": 411.0,
+   "total_superior": 451.7,
+   "caminhoes": 13
+  },
+  {
+   "data": "2026-12-18",
+   "dia_semana": "sexta",
+   "feriado": null,
+   "bairros": [
+    {
+     "bairro": "Santa Maria",
+     "previsto": 68.94,
+     "inferior": 62.72,
+     "superior": 75.77,
+     "media_7d": 67.96,
+     "variacao_pct": 1.4,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 67.96,
+      "nivel_recente": 67.38,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jabotiana",
+     "previsto": 49.02,
+     "inferior": 44.6,
+     "superior": 53.87,
+     "media_7d": 48.63,
+     "variacao_pct": 0.8,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 48.63,
+      "nivel_recente": 47.91,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Santos Dumont",
+     "previsto": 47.26,
+     "inferior": 43.0,
+     "superior": 51.94,
+     "media_7d": 46.83,
+     "variacao_pct": 0.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 46.83,
+      "nivel_recente": 46.2,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Farolândia",
+     "previsto": 45.7,
+     "inferior": 41.58,
+     "superior": 50.23,
+     "media_7d": 45.15,
+     "variacao_pct": 1.2,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 45.15,
+      "nivel_recente": 44.67,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Luzia",
+     "previsto": 35.87,
+     "inferior": 32.64,
+     "superior": 39.42,
+     "media_7d": 35.5,
+     "variacao_pct": 1.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 35.5,
+      "nivel_recente": 35.06,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Inácio Barbosa",
+     "previsto": 32.96,
+     "inferior": 29.99,
+     "superior": 36.23,
+     "media_7d": 32.68,
+     "variacao_pct": 0.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 32.68,
+      "nivel_recente": 32.22,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Siqueira Campos",
+     "previsto": 29.54,
+     "inferior": 26.87,
+     "superior": 32.46,
+     "media_7d": 29.14,
+     "variacao_pct": 1.3,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 29.14,
+      "nivel_recente": 28.87,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Grageru",
+     "previsto": 27.2,
+     "inferior": 24.75,
+     "superior": 29.89,
+     "media_7d": 26.95,
+     "variacao_pct": 0.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 26.95,
+      "nivel_recente": 26.58,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jardins",
+     "previsto": 26.07,
+     "inferior": 23.72,
+     "superior": 28.66,
+     "media_7d": 25.83,
+     "variacao_pct": 1.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 25.83,
+      "nivel_recente": 25.49,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Coroa do Meio",
+     "previsto": 23.13,
+     "inferior": 21.05,
+     "superior": 25.42,
+     "media_7d": 22.91,
+     "variacao_pct": 1.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 22.91,
+      "nivel_recente": 22.61,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Centro",
+     "previsto": 19.57,
+     "inferior": 17.81,
+     "superior": 21.51,
+     "media_7d": 19.4,
+     "variacao_pct": 0.9,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 19.4,
+      "nivel_recente": 19.13,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Atalaia",
+     "previsto": 18.97,
+     "inferior": 17.26,
+     "superior": 20.84,
+     "media_7d": 18.84,
+     "variacao_pct": 0.7,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 18.84,
+      "nivel_recente": 18.54,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sexta)",
+        "pct": 2.3
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    }
+   ],
+   "total": 424.2,
+   "total_superior": 466.2,
+   "caminhoes": 13
+  },
+  {
+   "data": "2026-12-19",
+   "dia_semana": "sábado",
+   "feriado": null,
+   "bairros": [
+    {
+     "bairro": "Atalaia",
+     "previsto": 40.12,
+     "inferior": 36.5,
+     "superior": 44.09,
+     "media_7d": 18.7,
+     "variacao_pct": 114.5,
+     "evento": 40000,
+     "explicacao": {
+      "media_7d": 18.7,
+      "nivel_recente": 18.48,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       },
+       {
+        "nome": "Evento (público estimado 40.000)",
+        "pct": 124.8
+       }
+      ]
+     },
+     "prioridade": "alta",
+     "motivos": [
+      "Evento (público estimado 40,000): +125%"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Santa Maria",
+     "previsto": 65.24,
+     "inferior": 59.36,
+     "superior": 71.71,
+     "media_7d": 67.98,
+     "variacao_pct": -4.0,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 67.98,
+      "nivel_recente": 67.56,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jabotiana",
+     "previsto": 45.81,
+     "inferior": 41.68,
+     "superior": 50.35,
+     "media_7d": 47.6,
+     "variacao_pct": -3.8,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 47.6,
+      "nivel_recente": 47.44,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Santos Dumont",
+     "previsto": 44.16,
+     "inferior": 40.18,
+     "superior": 48.54,
+     "media_7d": 46.16,
+     "variacao_pct": -4.3,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 46.16,
+      "nivel_recente": 45.73,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Farolândia",
+     "previsto": 43.17,
+     "inferior": 39.28,
+     "superior": 47.45,
+     "media_7d": 45.13,
+     "variacao_pct": -4.3,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 45.13,
+      "nivel_recente": 44.71,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Luzia",
+     "previsto": 33.77,
+     "inferior": 30.73,
+     "superior": 37.12,
+     "media_7d": 35.35,
+     "variacao_pct": -4.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 35.35,
+      "nivel_recente": 34.97,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Inácio Barbosa",
+     "previsto": 30.9,
+     "inferior": 28.11,
+     "superior": 33.96,
+     "media_7d": 32.35,
+     "variacao_pct": -4.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 32.35,
+      "nivel_recente": 32.0,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Siqueira Campos",
+     "previsto": 28.11,
+     "inferior": 25.57,
+     "superior": 30.89,
+     "media_7d": 29.5,
+     "variacao_pct": -4.7,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 29.5,
+      "nivel_recente": 29.11,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Grageru",
+     "previsto": 25.62,
+     "inferior": 23.31,
+     "superior": 28.16,
+     "media_7d": 26.84,
+     "variacao_pct": -4.5,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 26.84,
+      "nivel_recente": 26.54,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Jardins",
+     "previsto": 24.58,
+     "inferior": 22.37,
+     "superior": 27.02,
+     "media_7d": 25.8,
+     "variacao_pct": -4.7,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 25.8,
+      "nivel_recente": 25.46,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Coroa do Meio",
+     "previsto": 21.88,
+     "inferior": 19.9,
+     "superior": 24.04,
+     "media_7d": 22.94,
+     "variacao_pct": -4.6,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 22.94,
+      "nivel_recente": 22.65,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    },
+    {
+     "bairro": "Centro",
+     "previsto": 18.49,
+     "inferior": 16.83,
+     "superior": 20.33,
+     "media_7d": 19.43,
+     "variacao_pct": -4.8,
+     "evento": 0,
+     "explicacao": {
+      "media_7d": 19.43,
+      "nivel_recente": 19.15,
+      "fatores": [
+       {
+        "nome": "Dia da semana (sábado)",
+        "pct": -3.4
+       }
+      ]
+     },
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "relatos": {
+      "cheias": 0,
+      "vazias": 0
+     }
+    }
+   ],
+   "total": 421.8,
+   "total_superior": 463.7,
+   "caminhoes": 13
+  }
+ ]
+}

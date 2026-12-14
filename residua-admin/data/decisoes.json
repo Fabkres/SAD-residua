@@ -1,0 +1,23 @@
+[
+ {
+  "data_hora": "2026-12-12T17:40",
+  "dia_plano": "2026-12-12",
+  "recomendado": 13,
+  "aprovado": 13,
+  "observacao": ""
+ },
+ {
+  "data_hora": "2026-12-11T17:52",
+  "dia_plano": "2026-12-11",
+  "recomendado": 13,
+  "aprovado": 12,
+  "observacao": "1 caminhão na oficina"
+ },
+ {
+  "data_hora": "2026-12-10T18:05",
+  "dia_plano": "2026-12-10",
+  "recomendado": 13,
+  "aprovado": 13,
+  "observacao": ""
+ }
+]

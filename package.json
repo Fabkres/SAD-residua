@@ -1,0 +1,17 @@
+{
+  "name": "residua-coletor",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "tablet": "node scripts/mostrar-ip.js && next dev -p 3001 -H 0.0.0.0 --experimental-https",
+    "build": "next build",
+    "start": "next start -p 3001"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "next": "15.5.29",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  }
+}

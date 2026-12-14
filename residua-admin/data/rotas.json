@@ -1,0 +1,1820 @@
+{
+ "dia": "2026-12-13",
+ "caminhoes": 11,
+ "rotas": [
+  {
+   "caminhao": "Caminhão 01",
+   "paradas": [
+    {
+     "lixeira": "L-0001",
+     "bairro": "Santa Maria",
+     "lat": -10.983499,
+     "lon": -37.080233,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0010",
+     "bairro": "Santa Maria",
+     "lat": -10.983534,
+     "lon": -37.079132,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0014",
+     "bairro": "Santa Maria",
+     "lat": -10.985406,
+     "lon": -37.079994,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0003",
+     "bairro": "Santa Maria",
+     "lat": -10.987398,
+     "lon": -37.080517,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0004",
+     "bairro": "Santa Maria",
+     "lat": -10.990937,
+     "lon": -37.081145,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0013",
+     "bairro": "Santa Maria",
+     "lat": -10.990572,
+     "lon": -37.084821,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0007",
+     "bairro": "Santa Maria",
+     "lat": -10.987942,
+     "lon": -37.085659,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0006",
+     "bairro": "Santa Maria",
+     "lat": -10.987364,
+     "lon": -37.087659,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0011",
+     "bairro": "Santa Maria",
+     "lat": -10.988416,
+     "lon": -37.089077,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0017",
+     "bairro": "Santa Maria",
+     "lat": -10.990858,
+     "lon": -37.088691,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    },
+    {
+     "lixeira": "L-0019",
+     "bairro": "Santa Maria",
+     "lat": -10.986566,
+     "lon": -37.090955,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 11
+    }
+   ],
+   "carga": 30.5,
+   "bairros": [
+    "Santa Maria"
+   ],
+   "feitas": 7
+  },
+  {
+   "caminhao": "Caminhão 02",
+   "paradas": [
+    {
+     "lixeira": "L-0012",
+     "bairro": "Santa Maria",
+     "lat": -10.98365,
+     "lon": -37.090473,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0018",
+     "bairro": "Santa Maria",
+     "lat": -10.982696,
+     "lon": -37.088593,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0002",
+     "bairro": "Santa Maria",
+     "lat": -10.981692,
+     "lon": -37.088298,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0020",
+     "bairro": "Santa Maria",
+     "lat": -10.981039,
+     "lon": -37.089146,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0005",
+     "bairro": "Santa Maria",
+     "lat": -10.981435,
+     "lon": -37.085385,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0015",
+     "bairro": "Santa Maria",
+     "lat": -10.983449,
+     "lon": -37.084831,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0008",
+     "bairro": "Santa Maria",
+     "lat": -10.984945,
+     "lon": -37.084358,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0016",
+     "bairro": "Santa Maria",
+     "lat": -10.985038,
+     "lon": -37.08803,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0009",
+     "bairro": "Santa Maria",
+     "lat": -10.979054,
+     "lon": -37.081488,
+     "carga_estimada": 2.77,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0021",
+     "bairro": "Jabotiana",
+     "lat": -10.952789,
+     "lon": -37.105436,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    },
+    {
+     "lixeira": "L-0025",
+     "bairro": "Jabotiana",
+     "lat": -10.949907,
+     "lon": -37.105544,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 11
+    }
+   ],
+   "carga": 30.3,
+   "bairros": [
+    "Santa Maria",
+    "Jabotiana"
+   ],
+   "feitas": 4
+  },
+  {
+   "caminhao": "Caminhão 03",
+   "paradas": [
+    {
+     "lixeira": "L-0022",
+     "bairro": "Jabotiana",
+     "lat": -10.949883,
+     "lon": -37.105834,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0023",
+     "bairro": "Jabotiana",
+     "lat": -10.948323,
+     "lon": -37.107099,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0031",
+     "bairro": "Jabotiana",
+     "lat": -10.948739,
+     "lon": -37.108344,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0026",
+     "bairro": "Jabotiana",
+     "lat": -10.951665,
+     "lon": -37.108822,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0024",
+     "bairro": "Jabotiana",
+     "lat": -10.954902,
+     "lon": -37.109506,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0027",
+     "bairro": "Jabotiana",
+     "lat": -10.955289,
+     "lon": -37.111348,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0028",
+     "bairro": "Jabotiana",
+     "lat": -10.952124,
+     "lon": -37.114198,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0034",
+     "bairro": "Jabotiana",
+     "lat": -10.95117,
+     "lon": -37.11484,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0033",
+     "bairro": "Jabotiana",
+     "lat": -10.950716,
+     "lon": -37.113125,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0032",
+     "bairro": "Jabotiana",
+     "lat": -10.947883,
+     "lon": -37.114191,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    },
+    {
+     "lixeira": "L-0029",
+     "bairro": "Jabotiana",
+     "lat": -10.946204,
+     "lon": -37.111447,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 11
+    },
+    {
+     "lixeira": "L-0035",
+     "bairro": "Jabotiana",
+     "lat": -10.944386,
+     "lon": -37.11342,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 12
+    }
+   ],
+   "carga": 32.0,
+   "bairros": [
+    "Jabotiana"
+   ],
+   "feitas": 8
+  },
+  {
+   "caminhao": "Caminhão 04",
+   "paradas": [
+    {
+     "lixeira": "L-0030",
+     "bairro": "Jabotiana",
+     "lat": -10.944255,
+     "lon": -37.10892,
+     "carga_estimada": 2.66,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0049",
+     "bairro": "Santos Dumont",
+     "lat": -10.885698,
+     "lon": -37.076534,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0045",
+     "bairro": "Santos Dumont",
+     "lat": -10.881069,
+     "lon": -37.078126,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0042",
+     "bairro": "Santos Dumont",
+     "lat": -10.879372,
+     "lon": -37.078833,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0040",
+     "bairro": "Santos Dumont",
+     "lat": -10.879163,
+     "lon": -37.079254,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0036",
+     "bairro": "Santos Dumont",
+     "lat": -10.877939,
+     "lon": -37.077395,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0044",
+     "bairro": "Santos Dumont",
+     "lat": -10.879164,
+     "lon": -37.076485,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0047",
+     "bairro": "Santos Dumont",
+     "lat": -10.880387,
+     "lon": -37.074428,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0048",
+     "bairro": "Santos Dumont",
+     "lat": -10.882134,
+     "lon": -37.071984,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0038",
+     "bairro": "Santos Dumont",
+     "lat": -10.884421,
+     "lon": -37.070859,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    },
+    {
+     "lixeira": "L-0046",
+     "bairro": "Santos Dumont",
+     "lat": -10.885543,
+     "lon": -37.070485,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 11
+    },
+    {
+     "lixeira": "L-0041",
+     "bairro": "Santos Dumont",
+     "lat": -10.88369,
+     "lon": -37.069865,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 12
+    }
+   ],
+   "carga": 31.5,
+   "bairros": [
+    "Jabotiana",
+    "Santos Dumont"
+   ],
+   "feitas": 8
+  },
+  {
+   "caminhao": "Caminhão 05",
+   "paradas": [
+    {
+     "lixeira": "L-0037",
+     "bairro": "Santos Dumont",
+     "lat": -10.875511,
+     "lon": -37.073053,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0043",
+     "bairro": "Santos Dumont",
+     "lat": -10.875391,
+     "lon": -37.073301,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0039",
+     "bairro": "Santos Dumont",
+     "lat": -10.874661,
+     "lon": -37.070153,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0051",
+     "bairro": "Farolândia",
+     "lat": -10.959394,
+     "lon": -37.058107,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0062",
+     "bairro": "Farolândia",
+     "lat": -10.961484,
+     "lon": -37.059844,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0053",
+     "bairro": "Farolândia",
+     "lat": -10.960526,
+     "lon": -37.061869,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0059",
+     "bairro": "Farolândia",
+     "lat": -10.961274,
+     "lon": -37.064359,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0052",
+     "bairro": "Farolândia",
+     "lat": -10.965861,
+     "lon": -37.059715,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0055",
+     "bairro": "Farolândia",
+     "lat": -10.966735,
+     "lon": -37.059771,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0054",
+     "bairro": "Farolândia",
+     "lat": -10.963917,
+     "lon": -37.057796,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    },
+    {
+     "lixeira": "L-0060",
+     "bairro": "Farolândia",
+     "lat": -10.965973,
+     "lon": -37.056217,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 11
+    }
+   ],
+   "carga": 30.1,
+   "bairros": [
+    "Santos Dumont",
+    "Farolândia"
+   ],
+   "feitas": 6
+  },
+  {
+   "caminhao": "Caminhão 06",
+   "paradas": [
+    {
+     "lixeira": "L-0057",
+     "bairro": "Farolândia",
+     "lat": -10.969187,
+     "lon": -37.054799,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0058",
+     "bairro": "Farolândia",
+     "lat": -10.970938,
+     "lon": -37.056964,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0061",
+     "bairro": "Farolândia",
+     "lat": -10.970829,
+     "lon": -37.058458,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0050",
+     "bairro": "Farolândia",
+     "lat": -10.970636,
+     "lon": -37.064525,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0056",
+     "bairro": "Farolândia",
+     "lat": -10.961817,
+     "lon": -37.05509,
+     "carga_estimada": 2.78,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0072",
+     "bairro": "Luzia",
+     "lat": -10.93888,
+     "lon": -37.073462,
+     "carga_estimada": 2.84,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0070",
+     "bairro": "Luzia",
+     "lat": -10.937746,
+     "lon": -37.073242,
+     "carga_estimada": 2.84,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0071",
+     "bairro": "Luzia",
+     "lat": -10.935087,
+     "lon": -37.077032,
+     "carga_estimada": 2.84,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0066",
+     "bairro": "Luzia",
+     "lat": -10.932623,
+     "lon": -37.07712,
+     "carga_estimada": 2.84,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0069",
+     "bairro": "Luzia",
+     "lat": -10.932235,
+     "lon": -37.077814,
+     "carga_estimada": 2.84,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    },
+    {
+     "lixeira": "L-0068",
+     "bairro": "Luzia",
+     "lat": -10.932576,
+     "lon": -37.078666,
+     "carga_estimada": 2.84,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 11
+    }
+   ],
+   "carga": 30.9,
+   "bairros": [
+    "Farolândia",
+    "Luzia"
+   ],
+   "feitas": 8
+  },
+  {
+   "caminhao": "Caminhão 07",
+   "paradas": [
+    {
+     "lixeira": "L-0063",
+     "bairro": "Luzia",
+     "lat": -10.93529,
+     "lon": -37.081283,
+     "carga_estimada": 2.84,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0067",
+     "bairro": "Luzia",
+     "lat": -10.939919,
+     "lon": -37.080742,
+     "carga_estimada": 2.84,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0064",
+     "bairro": "Luzia",
+     "lat": -10.941618,
+     "lon": -37.079642,
+     "carga_estimada": 2.84,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0065",
+     "bairro": "Luzia",
+     "lat": -10.941847,
+     "lon": -37.079847,
+     "carga_estimada": 2.84,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0082",
+     "bairro": "Inácio Barbosa",
+     "lat": -10.950918,
+     "lon": -37.072651,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0079",
+     "bairro": "Inácio Barbosa",
+     "lat": -10.957008,
+     "lon": -37.069221,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0074",
+     "bairro": "Inácio Barbosa",
+     "lat": -10.960175,
+     "lon": -37.06884,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0080",
+     "bairro": "Inácio Barbosa",
+     "lat": -10.958565,
+     "lon": -37.073392,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0076",
+     "bairro": "Inácio Barbosa",
+     "lat": -10.957988,
+     "lon": -37.064328,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0081",
+     "bairro": "Inácio Barbosa",
+     "lat": -10.958445,
+     "lon": -37.063014,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    },
+    {
+     "lixeira": "L-0073",
+     "bairro": "Inácio Barbosa",
+     "lat": -10.95606,
+     "lon": -37.062927,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 11
+    }
+   ],
+   "carga": 29.8,
+   "bairros": [
+    "Luzia",
+    "Inácio Barbosa"
+   ],
+   "feitas": 3
+  },
+  {
+   "caminhao": "Caminhão 08",
+   "paradas": [
+    {
+     "lixeira": "L-0075",
+     "bairro": "Inácio Barbosa",
+     "lat": -10.954766,
+     "lon": -37.062589,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0078",
+     "bairro": "Inácio Barbosa",
+     "lat": -10.953445,
+     "lon": -37.062341,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0077",
+     "bairro": "Inácio Barbosa",
+     "lat": -10.952882,
+     "lon": -37.065395,
+     "carga_estimada": 2.63,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0088",
+     "bairro": "Siqueira Campos",
+     "lat": -10.920258,
+     "lon": -37.069062,
+     "carga_estimada": 2.94,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0086",
+     "bairro": "Siqueira Campos",
+     "lat": -10.91541,
+     "lon": -37.066463,
+     "carga_estimada": 2.94,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0084",
+     "bairro": "Siqueira Campos",
+     "lat": -10.913864,
+     "lon": -37.066089,
+     "carga_estimada": 2.94,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0083",
+     "bairro": "Siqueira Campos",
+     "lat": -10.913755,
+     "lon": -37.06825,
+     "carga_estimada": 2.94,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0087",
+     "bairro": "Siqueira Campos",
+     "lat": -10.913377,
+     "lon": -37.071793,
+     "carga_estimada": 2.94,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0090",
+     "bairro": "Siqueira Campos",
+     "lat": -10.91224,
+     "lon": -37.072642,
+     "carga_estimada": 2.94,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0089",
+     "bairro": "Siqueira Campos",
+     "lat": -10.911832,
+     "lon": -37.064217,
+     "carga_estimada": 2.94,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    },
+    {
+     "lixeira": "L-0085",
+     "bairro": "Siqueira Campos",
+     "lat": -10.91732,
+     "lon": -37.062464,
+     "carga_estimada": 2.94,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 11
+    }
+   ],
+   "carga": 31.4,
+   "bairros": [
+    "Inácio Barbosa",
+    "Siqueira Campos"
+   ],
+   "feitas": 8
+  },
+  {
+   "caminhao": "Caminhão 09",
+   "paradas": [
+    {
+     "lixeira": "L-0091",
+     "bairro": "Grageru",
+     "lat": -10.93004,
+     "lon": -37.062376,
+     "carga_estimada": 2.73,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0092",
+     "bairro": "Grageru",
+     "lat": -10.930468,
+     "lon": -37.06572,
+     "carga_estimada": 2.73,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0093",
+     "bairro": "Grageru",
+     "lat": -10.930012,
+     "lon": -37.07144,
+     "carga_estimada": 2.73,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0095",
+     "bairro": "Grageru",
+     "lat": -10.937967,
+     "lon": -37.069017,
+     "carga_estimada": 2.73,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0094",
+     "bairro": "Grageru",
+     "lat": -10.940637,
+     "lon": -37.071757,
+     "carga_estimada": 2.73,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0096",
+     "bairro": "Grageru",
+     "lat": -10.93875,
+     "lon": -37.065195,
+     "carga_estimada": 2.73,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0098",
+     "bairro": "Grageru",
+     "lat": -10.939008,
+     "lon": -37.063866,
+     "carga_estimada": 2.73,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0097",
+     "bairro": "Grageru",
+     "lat": -10.940532,
+     "lon": -37.064915,
+     "carga_estimada": 2.73,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0105",
+     "bairro": "Jardins",
+     "lat": -10.937752,
+     "lon": -37.063391,
+     "carga_estimada": 3.43,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0108",
+     "bairro": "Jardins",
+     "lat": -10.938431,
+     "lon": -37.060235,
+     "carga_estimada": 3.43,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    },
+    {
+     "lixeira": "L-0106",
+     "bairro": "Jardins",
+     "lat": -10.943936,
+     "lon": -37.060184,
+     "carga_estimada": 3.43,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 11
+    }
+   ],
+   "carga": 32.1,
+   "bairros": [
+    "Grageru",
+    "Jardins"
+   ],
+   "feitas": 4
+  },
+  {
+   "caminhao": "Caminhão 10",
+   "paradas": [
+    {
+     "lixeira": "L-0107",
+     "bairro": "Jardins",
+     "lat": -10.946647,
+     "lon": -37.056481,
+     "carga_estimada": 3.43,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0110",
+     "bairro": "Jardins",
+     "lat": -10.94645,
+     "lon": -37.054798,
+     "carga_estimada": 3.43,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0109",
+     "bairro": "Jardins",
+     "lat": -10.937646,
+     "lon": -37.054434,
+     "carga_estimada": 3.43,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0111",
+     "bairro": "Coroa do Meio",
+     "lat": -10.955409,
+     "lon": -37.048633,
+     "carga_estimada": 3.13,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0113",
+     "bairro": "Coroa do Meio",
+     "lat": -10.958688,
+     "lon": -37.049845,
+     "carga_estimada": 3.13,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0114",
+     "bairro": "Coroa do Meio",
+     "lat": -10.958066,
+     "lon": -37.043417,
+     "carga_estimada": 3.13,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0112",
+     "bairro": "Coroa do Meio",
+     "lat": -10.959116,
+     "lon": -37.043335,
+     "carga_estimada": 3.13,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0116",
+     "bairro": "Coroa do Meio",
+     "lat": -10.962074,
+     "lon": -37.042335,
+     "carga_estimada": 3.13,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0115",
+     "bairro": "Coroa do Meio",
+     "lat": -10.956113,
+     "lon": -37.041358,
+     "carga_estimada": 3.13,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0099",
+     "bairro": "Centro",
+     "lat": -10.916747,
+     "lon": -37.052273,
+     "carga_estimada": 2.62,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    }
+   ],
+   "carga": 31.7,
+   "bairros": [
+    "Jardins",
+    "Coroa do Meio",
+    "Centro"
+   ],
+   "feitas": 3
+  },
+  {
+   "caminhao": "Caminhão 11",
+   "paradas": [
+    {
+     "lixeira": "L-0102",
+     "bairro": "Centro",
+     "lat": -10.909671,
+     "lon": -37.053705,
+     "carga_estimada": 2.62,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 1
+    },
+    {
+     "lixeira": "L-0103",
+     "bairro": "Centro",
+     "lat": -10.910107,
+     "lon": -37.055524,
+     "carga_estimada": 2.62,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 2
+    },
+    {
+     "lixeira": "L-0100",
+     "bairro": "Centro",
+     "lat": -10.90574,
+     "lon": -37.049539,
+     "carga_estimada": 2.62,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 3
+    },
+    {
+     "lixeira": "L-0101",
+     "bairro": "Centro",
+     "lat": -10.907261,
+     "lon": -37.048104,
+     "carga_estimada": 2.62,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 4
+    },
+    {
+     "lixeira": "L-0104",
+     "bairro": "Centro",
+     "lat": -10.90738,
+     "lon": -37.044479,
+     "carga_estimada": 2.62,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "cheia",
+     "ordem": 5
+    },
+    {
+     "lixeira": "L-0117",
+     "bairro": "Atalaia",
+     "lat": -10.980593,
+     "lon": -37.040285,
+     "carga_estimada": 3.07,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 6
+    },
+    {
+     "lixeira": "L-0120",
+     "bairro": "Atalaia",
+     "lat": -10.984235,
+     "lon": -37.039662,
+     "carga_estimada": 3.07,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": true,
+     "status_relatado": "vazia",
+     "ordem": 7
+    },
+    {
+     "lixeira": "L-0121",
+     "bairro": "Atalaia",
+     "lat": -10.986448,
+     "lon": -37.047967,
+     "carga_estimada": 3.07,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 8
+    },
+    {
+     "lixeira": "L-0119",
+     "bairro": "Atalaia",
+     "lat": -10.98319,
+     "lon": -37.048424,
+     "carga_estimada": 3.07,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 9
+    },
+    {
+     "lixeira": "L-0118",
+     "bairro": "Atalaia",
+     "lat": -10.989062,
+     "lon": -37.05068,
+     "carga_estimada": 3.07,
+     "prioridade": "normal",
+     "motivos": [
+      "Volume dentro do normal para o dia"
+     ],
+     "feita": false,
+     "status_relatado": null,
+     "ordem": 10
+    }
+   ],
+   "carga": 28.5,
+   "bairros": [
+    "Centro",
+    "Atalaia"
+   ],
+   "feitas": 7
+  }
+ ]
+}
